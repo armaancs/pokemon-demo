@@ -1,0 +1,31 @@
+//Title of program:
+//Created By: 
+//Last Modified: 29/05/2023
+//A brief description
+import hsa.Console;
+import java.awt.*;
+import java.util.*;
+import java.io.*;
+
+public class Pokemon
+{
+  //class
+  static Console c;
+  
+  public static void main(String[] args) throws IOException
+  {
+  //main
+    
+    c = new Console();
+    
+    //Variable Declaration
+   
+    
+    //Inputs
+    
+    
+    //Calculations
+    
+      
+  }//niam
+}//ssalc

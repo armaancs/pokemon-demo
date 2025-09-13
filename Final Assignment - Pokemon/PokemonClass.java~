@@ -1,0 +1,20 @@
+//Title of program:
+//Created By: 
+//Last Modified: 29/05/2023
+//A brief description
+import hsa.Console;
+import java.awt.*;
+import java.util.*;
+import java.io.*;
+
+public class PokemonClass
+{
+  private int hp;
+  private string moves;
+  private string name;
+  
+  
+    
+      
+  
+}//ssalc

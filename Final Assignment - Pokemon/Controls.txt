@@ -1,0 +1,16 @@
+W - Move Forward
+A - Move Down
+S - Move Left
+D - Move Right
+e - interact with Professor Oak
+f - interact with Mr.Burns(Battle AI)
+c - Opens controls
+p - Start a new game (Start back up with 0 pokemon)
+q - Exits the game
+t - displays stats (W-L ratio against bot)
+
+How to start: 
+Find professor oak (on left entrance from spawn) and talk to him
+Once you get your Starter, find Mr.Burns (on right entrance from spawn), and challenge him to a duel     
+
+(Press any key to continue)

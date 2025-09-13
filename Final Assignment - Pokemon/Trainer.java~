@@ -1,0 +1,25 @@
+//Title of program:
+//Created By: 
+//Last Modified: 29/05/2023
+//A brief description
+import hsa.Console;
+import java.awt.*;
+import java.util.*;
+import java.io.*;
+
+public class Trainer
+{
+  private String name;
+  private String pokemonTeam;
+  private String gender;
+  
+public Trainer(String trainerName, String team, String gender)
+  {
+    name = trainerName;
+    pokemonTeam = team;
+    gender = gender
+  }
+
+c.wait(50);
+  
+}//ssalc
